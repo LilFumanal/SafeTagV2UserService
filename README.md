@@ -7,7 +7,7 @@ Ce microservice gère l'inscription, l'authentification et les profils des utili
 
 ## Configuration JWT
 
-Le profil par défaut est `prod` et exige `JWT_SECRET` (clé Base64 forte, identique à celle de la Gateway). Pour un lancement local, définir explicitement `SPRING_PROFILES_ACTIVE=local` et `JWT_SECRET`. Ne pas déployer avec le profil `local`.
+Le profil par défaut est `prod` et exige `JWT_SECRET` (clé Base64 forte, identique à celle de la Gateway). Les JWT sont signés en HS256 pour correspondre au décodeur de la Gateway. Pour un lancement local, définir explicitement `SPRING_PROFILES_ACTIVE=local` et `JWT_SECRET`. Ne pas déployer avec le profil `local`.
 
 ---
 
