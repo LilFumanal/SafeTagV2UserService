@@ -5,6 +5,10 @@ Ce microservice gère l'inscription, l'authentification et les profils des utili
 *   **Port par défaut :** `8084`
 *   **Technologies :** Java / Spring Boot
 
+## Configuration JWT
+
+Le profil par défaut est `prod` et exige `JWT_SECRET` (clé Base64 forte, identique à celle de la Gateway). Pour un lancement local, définir explicitement `SPRING_PROFILES_ACTIVE=local` et `JWT_SECRET`. Ne pas déployer avec le profil `local`.
+
 ---
 
 ## 🚀 API Référence
@@ -34,10 +38,8 @@ Ce microservice gère l'inscription, l'authentification et les profils des utili
 }
 ```
 * **Réponse :**
-```JSON
-{
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0M0BzYWZldGFnLmNvbSIsImV4cCI6MTcxOTk5OTk5OX0.signature"
-}
+```text
+eyJ...
 ```
 ### 2. Gestion des Utilisateurs
 
